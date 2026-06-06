@@ -1,0 +1,257 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: minha-gameteca
+meta:
+  id: wrk_cda837b3b32b4562af4e18555288164f
+  created: 1780704594958
+  modified: 1780704594958
+  description: ""
+collection:
+  - url: http://localhost:3001/jogos/1
+    name: Buscar jogo por ID
+    meta:
+      id: req_e338442b88424671a92c1af188f69989
+      created: 1780704615969
+      modified: 1780704663955
+      isPrivate: false
+      description: ""
+      sortKey: -1780704615969
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.6.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3001/jogos
+    name: Listar jogos
+    meta:
+      id: req_8920ba14ac9b4374b5bcc313474ef0dc
+      created: 1780704671959
+      modified: 1780704694958
+      isPrivate: false
+      description: ""
+      sortKey: -1780704671959
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.6.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3001/jogos
+    name: Cadastrar jogo
+    meta:
+      id: req_8258bb3af8914a16b2d07447ae4420c5
+      created: 1780704699356
+      modified: 1780704788064
+      isPrivate: false
+      description: ""
+      sortKey: -1780704699356
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "titulo": "Elden Ring",
+          "plataforma": "PC",
+          "genero": "RPG"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.6.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3001/jogos/1
+    name: Deletar jogo
+    meta:
+      id: req_10746effec30492a91c3c9381e86046a
+      created: 1780704744080
+      modified: 1780704756852
+      isPrivate: false
+      description: ""
+      sortKey: -1780704744080
+    method: DELETE
+    headers:
+      - name: User-Agent
+        value: insomnia/12.6.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3002/usuarios
+    name: Listar usuários
+    meta:
+      id: req_4acd631f466340b09b3b431dc2e609b2
+      created: 1780704850764
+      modified: 1780704864942
+      isPrivate: false
+      description: ""
+      sortKey: -1780704850764
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.6.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3002/usuarios/1
+    name: Buscar usuário por ID
+    meta:
+      id: req_c288b188651b45ab891545405fba22c7
+      created: 1780704876578
+      modified: 1780704891193
+      isPrivate: false
+      description: ""
+      sortKey: -1780704876578
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.6.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3002/usuarios
+    name: Cadastrar usuário
+    meta:
+      id: req_47713b41e6d644179eb598cd1706e2c8
+      created: 1780704900521
+      modified: 1780704916775
+      isPrivate: false
+      description: ""
+      sortKey: -1780704900521
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "nome": "Diego",
+          "email": "diego@email.com"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.6.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3000/biblioteca
+    name: Adicionar jogo à biblioteca
+    meta:
+      id: req_b68ac9a68ad64b4a87284a222eca3313
+      created: 1780704924727
+      modified: 1780704952031
+      isPrivate: false
+      description: ""
+      sortKey: -1780704924727
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "usuarioId": 1,
+          "jogoId": 2
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.6.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3000/biblioteca/4
+    name: Ver biblioteca do usuário
+    meta:
+      id: req_a44c25a120bf4262a34a6b3bf35e6f67
+      created: 1780704955720
+      modified: 1780705053646
+      isPrivate: false
+      description: ""
+      sortKey: -1780704955720
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.6.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_cecd0ef749b3c7d9b8fb4eeb2b2622157460d7bf
+    created: 1780704594961
+    modified: 1780704594961
+environments:
+  name: Base Environment
+  meta:
+    id: env_cecd0ef749b3c7d9b8fb4eeb2b2622157460d7bf
+    created: 1780704594959
+    modified: 1780704594959
+    isPrivate: false
